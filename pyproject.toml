@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-speech-bubble-detector"
 description = "Speech bubble detector for ComfyUI based on SAM3 Text Segmentation with crop-locked region detection for manga/manhwa cleanup workflows."
-version = "1.0.0"
+version = "1.0.1"
 license = {file = "LICENSE"}
 dependencies = [
     "comfy-env==0.3.89"
