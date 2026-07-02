@@ -4,8 +4,7 @@ description = "Speech bubble detector for ComfyUI based on SAM3 Text Segmentatio
 version = "1.0.0"
 license = {file = "LICENSE"}
 dependencies = [
-    "comfy-env==0.3.89",
-    "comfy-3d-viewers==0.2.44"
+    "comfy-env==0.3.89"
 ]
 
 [tool.comfy]
