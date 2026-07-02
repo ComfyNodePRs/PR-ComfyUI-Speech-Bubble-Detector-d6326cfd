@@ -8,7 +8,7 @@ dependencies = [
 ]
 
 [tool.comfy]
-PublisherId = "dominik124421"
+PublisherId = "daminik124421"
 DisplayName = "ComfyUI Speech Bubble Detector"
 Icon = ""
 
